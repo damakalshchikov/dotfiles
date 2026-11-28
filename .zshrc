@@ -102,3 +102,9 @@ new-report() {
     rm -rf "$dest/.git" "$dest/build"
     rm -f  "$dest/README.md" "$dest/README.ru.md" "$dest/LICENSE" "$dest/.DS_Store" "$dest/main.pdf"
 }
+
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/mad/.docker/completions $fpath)
+autoload -Uz compinit
+(( ${+_comps[docker]} )) || compinit
+# End of Docker CLI completions
