@@ -4,6 +4,8 @@
 # CLI утилиты
 brew "gh"
 brew "go"
+# brew "openstackclient"                    Используется в работе
+# brew "shellcheck"                         Проверка shell-скриптов
 # brew rclone                               Используется в работе
 brew "syncthing", restart_service: :changed
 brew "zsh-autosuggestions"
@@ -21,13 +23,13 @@ cask "happ"
 cask "keyboardcleantool"
 cask "lens"
 cask "obsidian"
-# cask "readest"
+# cask "readest"          Используется для чтения книг формата PDF и EPUB
 cask "spotify"
 cask "tailscale-app"
 cask "termius"
 cask "ungoogled-chromium"
 cask "visual-studio-code"
-# cask "zed"
+# cask "zed"              IDE на Rust
 
 # App Store
 # KeePassium - Менеджер паролей для работы с базами паролей формата .kdbx
