@@ -56,3 +56,8 @@
 # Расширенный контекст при конфликтах
 # [merge]
 #     conflictstyle = zdiff3
+
+# Для рабочих репоизториев применяется
+# gitconfig с рабочими настройками
+[includeIf "gitdir:~/programming/work/"]
+    path = ~/.config/work/gitconfig
