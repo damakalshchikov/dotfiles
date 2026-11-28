@@ -1,3 +1,8 @@
+# Подключение рабочих дотфайлов, если они есть
+if [[ -r "$HOME/.config/work/zshrc" ]]; then
+  source "$HOME/.config/work/zshrc"
+fi
+
 # Утилита: добавить путь только если директория существует
 path_prepend() {
     [[ -d "$1" ]] && export PATH="$1:$PATH"
