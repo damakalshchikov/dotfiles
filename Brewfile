@@ -4,8 +4,7 @@
 # CLI утилиты
 brew "gh"
 brew "go"
-# brew "openstackclient"
-# brew "shellcheck"
+# brew rclone                               Используется в работе
 brew "syncthing", restart_service: :changed
 brew "zsh-autosuggestions"
 brew "zsh-completions"
