@@ -3,6 +3,7 @@
 
 # CLI утилиты
 # brew "ansible"                            Используется в работе
+# brew "ansible-lint"                       Используется в работе
 brew "gh"
 brew "go"
 # brew "openstackclient"                    Используется в работе
